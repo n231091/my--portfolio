@@ -1,0 +1,43 @@
+body{
+    background-color: #f0f6ff;
+    font-family:arial;
+    text-align:center;
+}
+h1{
+    color:darkgreen;
+    padding:30px;
+    text-align:center;
+}
+h2{
+    color:red;
+    padding:30px;
+    text-align: left;
+}
+h3{
+    color:black;
+    padding:15px;
+    text-align: left;
+}
+h3 span{
+    font-size: 18px;
+    font-weight: normal;
+}
+p{
+    color:black;
+    font-size: 18px;
+    text-align: left;
+}
+li{
+    color:black;
+    padding:13px;
+    text-align: left;
+}
+.box{
+border:2px seagreen;
+border-radius: 10px;
+background-color:pink;
+margin:20px
+}
+.box h2{
+    color:blue;
+}
